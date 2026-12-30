@@ -1,0 +1,13 @@
+
+> radmir_selenium_assik4@1.0.0 test
+> mocha test --timeout 60000
+
+
+
+  Book a flight (blazedemo) - Page Object Model
+      booking id: 1798545536487
+    ✔ should book a flight from Paris to London (4363ms)
+
+
+  1 passing (20s)
+
